@@ -5,6 +5,32 @@
 + [全局参数](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%85%A8%E5%B1%80%E5%8F%82%E6%95%B0)
 + [防止连续的重复请求](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E9%98%B2%E6%AD%A2%E8%BF%9E%E7%BB%AD%E7%9A%84%E9%87%8D%E5%A4%8D%E8%AF%B7%E6%B1%82)
 
-## [ResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
+## [回调](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
 + [ResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#resultcallback)
 + [DataCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#datacallback)
++ [GsonCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#gsoncallback)
++ [FileResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#fileresultcallback)
++ [BitmapResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#bitmapresultcallback)
++ [GlideCallBack
+](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#glidecallback)
+
+## [网络请求](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
++ [通用链式调用方法
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E9%80%9A%E7%94%A8%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95)
++ [GET请求示例
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#get%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B)
++ [POST请求示例,使用map](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%BD%BF%E7%94%A8map)
++ [POST请求示例,不使用map
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%B8%8D%E4%BD%BF%E7%94%A8map)
++ [POST请求提交JSON数据示例](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E6%8F%90%E4%BA%A4json%E6%95%B0%E6%8D%AE%E7%A4%BA%E4%BE%8B)
++ [表单提交,包含文件上传](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E8%A1%A8%E5%8D%95%E6%8F%90%E4%BA%A4%E5%8C%85%E5%90%AB%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0)
++ [post文件上传
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0)
++ [文件下载
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD)
++ [多文件同时下载
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E5%A4%9A%E6%96%87%E4%BB%B6%E5%90%8C%E6%97%B6%E4%B8%8B%E8%BD%BD)
++ [关于多线程分段下载
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E5%85%B3%E4%BA%8E%E5%A4%9A%E7%BA%BF%E7%A8%8B%E5%88%86%E6%AE%B5%E4%B8%8B%E8%BD%BD)
++ [glide图片加载进度监听
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E5%85%B3%E4%BA%8E%E5%A4%9A%E7%BA%BF%E7%A8%8B%E5%88%86%E6%AE%B5%E4%B8%8B%E8%BD%BD)
