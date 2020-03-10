@@ -105,6 +105,7 @@ BitmapResultCallBack通常用做图片下载，它继承自ResultCallBack并新�
 ```
 
 ## GlideCallBack
-GlideCallBack继承自BitmapResultCallBack。用来完成对glide进度的监听。但它是个空方法。
+GlideCallBack继承自BitmapResultCallBack。用来完成对glide进度的监听。但它是个空方法。使用方法参考[glide图片加载进度监听
+](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#glide%E5%9B%BE%E7%89%87%E5%8A%A0%E8%BD%BD%E8%BF%9B%E5%BA%A6%E7%9B%91%E5%90%AC)
 
 ### 以上相关的callback就是Oksimple的核心，之后的post，get，文件上传下载进度监听也都是基于这些callback进行操作
