@@ -51,7 +51,7 @@ interface BaseProgressListener {
 ```
 下载和上传进度重写了RequestBody和ResponseBody，这样做的好处是可以为接入glide监听图片的加载进度，所以默认的上传和下载的进度回调都是在子线程回调，但我们一般展示进度是在主线程，所以我又新增了两个主线程回调的方法。
 目前内置了四个callback，涵盖了常用的大部分需求，这四个callback都继承自ResultCallBack，当然，你也可以根据需求重写
-- DataCallBack，用于常get,post，文件上传等，需要获取服务器端返回json的都可以重写这个
+- DataCallBack，通常用于get,post，文件上传等。需要获取服务器端返回json的情况都可以使用这个
 - FileResultCallBack，用于文件下载，支持断点续传
 - GlideCallBack，接入glide，获取glide加载进度
 - BitmapResultCallBack，获取bitmap，支持下载进度，通常情况下用不到，因为一般不会直接下载图片，都是接入第三方框架，作为GlideCallBack的父类
@@ -78,7 +78,7 @@ abstract fun getData(data: E, rawBodyString: String, call: Call, response: Respo
 ```
 
 ## GsonCallBack
-GsonCallBack是我以gson为例子，重写了datacalllback，方便大家理解datacalllback的用法。重写了datacalllback，主要是重写stringToData方法。重写的意义在于把服务器端返回的json数据，转化为泛型定义的实体类，这里你可以使用gson，fastjson。也可以不像我一样使用getGenericSuperclass方法，而改为直接传入一个class类，都是可以的，看自己的喜好。
+GsonCallBack是我以gson为例子，重写了datacalllback，方便大家理解datacalllback的用法。重写datacalllback，主要是重写stringToData方法。重写的意义在于把服务器端返回的json数据，转化为泛型定义的实体类，这里你可以使用gson，fastjson。也可以不像我一样使用getGenericSuperclass方法，而改为直接传入一个class类，都是可以的，看自己的喜好。
 ```kotlin
 abstract class GsonCallBack<E> :DataCallBack<E>() {
     private val gson=Gson()
