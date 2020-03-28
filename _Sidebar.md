@@ -4,6 +4,7 @@
 + [无网络启用okhttp FORCE_CACHE](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E6%97%A0%E7%BD%91%E7%BB%9C%E5%90%AF%E7%94%A8okhttp-force_cache)
 + [全局参数](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%85%A8%E5%B1%80%E5%8F%82%E6%95%B0)
 + [防止连续的重复请求](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E9%98%B2%E6%AD%A2%E8%BF%9E%E7%BB%AD%E7%9A%84%E9%87%8D%E5%A4%8D%E8%AF%B7%E6%B1%82)
++ [brotli压缩](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#brotliinterceptor)
 
 ## [回调](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
 + [ResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#resultcallback)
