@@ -8,7 +8,7 @@
 + [brotli压缩](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#brotliinterceptor)
 
 ## [策略系统](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F)
-+ [为什么](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#resultcallback)
++ [为什么](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F#%E4%B8%BA%E4%BB%80%E4%B9%88)
 ## [回调](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
 + [ResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#resultcallback)
 + [DataCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#datacallback)
