@@ -9,6 +9,8 @@
 
 ## [策略系统](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F)
 + [为什么](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F#%E4%B8%BA%E4%BB%80%E4%B9%88)
++ [是什么](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F#%E6%98%AF%E4%BB%80%E4%B9%88)
++ [怎么用](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F#%E6%80%8E%E4%B9%88%E7%94%A8)
 ## [回调](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
 + [ResultCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#resultcallback)
 + [DataCallBack](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack#datacallback)
