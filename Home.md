@@ -8,6 +8,7 @@ oksimple是一个对okhttp进行二次封装的网络请求库，简单易用，
 
 ## 如何使用Oksimple
 + [初始化](https://github.com/AllenXiao1994/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
++ [策略系统](https://github.com/GateOfTruth/OkSimple/wiki/%E7%AD%96%E7%95%A5%E7%B3%BB%E7%BB%9F)
 + [callback](https://github.com/AllenXiao1994/OkSimple/wiki/ResultCallBack)
 + [网络请求](https://github.com/AllenXiao1994/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82)
 
