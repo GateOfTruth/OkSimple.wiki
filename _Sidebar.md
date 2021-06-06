@@ -25,6 +25,8 @@
 ](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E9%80%9A%E7%94%A8%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95)
 + [GET请求示例
 ](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#get%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B)
++ [同步请求示例
+](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E5%90%8C%E6%AD%A5%E8%AF%B7%E6%B1%82)
 + [POST请求示例,使用map](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%BD%BF%E7%94%A8map)
 + [POST请求示例,不使用map
 ](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%B8%8D%E4%BD%BF%E7%94%A8map)
