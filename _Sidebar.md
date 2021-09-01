@@ -30,6 +30,8 @@
 + [POST请求示例,使用map](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%BD%BF%E7%94%A8map)
 + [POST请求示例,不使用map
 ](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B%E4%B8%8D%E4%BD%BF%E7%94%A8map)
++ [HEAD，DELETE，PATCH，PUT等请求的请求方法
+](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#headdeletepatchput%E7%AD%89%E8%AF%B7%E6%B1%82%E7%9A%84%E8%AF%B7%E6%B1%82%E6%96%B9%E6%B3%95)
 + [POST请求提交JSON数据示例](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#post%E8%AF%B7%E6%B1%82%E6%8F%90%E4%BA%A4json%E6%95%B0%E6%8D%AE%E7%A4%BA%E4%BE%8B)
 + [表单提交,包含文件上传](https://github.com/GateOfTruth/OkSimple/wiki/%E7%BD%91%E7%BB%9C%E8%AF%B7%E6%B1%82#%E8%A1%A8%E5%8D%95%E6%8F%90%E4%BA%A4%E5%8C%85%E5%90%AB%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0)
 + [post文件上传
