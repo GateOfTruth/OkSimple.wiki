@@ -99,7 +99,7 @@ finish方法是FileResultCallBack继承ResultCallBack后新增的方法，下载
 
 
 ## BitmapResultCallBack
-BitmapResultCallBack通常用做图片下载，它继承自ResultCallBack并新增了finish方法。通常情况下来说，这个callback用的会比较少。他的子类GlideCallBack会用的比较多。因为需要通过它，来完成对glide进度的监听。
+BitmapResultCallBack通常用做图片下载，它继承自ResultCallBack并新增了finish方法。通常情况下来说，这个callback用的会比较少。他的子类GlideCallBack会用的比较多。因为需要通过它，来完成对glide进度的监听。3.1.4版本及以后的版本，去除了BitmapResultCallBack对图片的进度下载监听，因为实际情况中，直接通过response的stream读取图片的情况很少
 ```kotlin
      abstract fun finish(bitmap: Bitmap)
 ```
