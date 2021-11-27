@@ -78,7 +78,7 @@ abstract fun getData(data: E, rawBodyString: String, call: Call, response: Respo
 ```
 
 ## GsonCallBack
-GsonCallBack是我以gson为例子，重写了datacalllback，方便大家理解datacalllback的用法。重写datacalllback，主要是重写stringToData方法。重写的意义在于把服务器端返回的json数据，转化为泛型定义的实体类，这里你可以使用gson，fastjson。也可以不像我一样使用getGenericSuperclass方法，而改为直接传入一个class类，都是可以的，看自己的喜好。
+GsonCallBack是我以gson为例子，重写了datacalllback，方便大家理解datacalllback的用法，诸如gson，moshi，fastjson等用来序列化和反序列化的对象，建议做单例处理，这里只是作为演示用。重写datacalllback，主要是重写stringToData方法。重写的意义在于把服务器端返回的json数据，转化为泛型定义的实体类，这里你可以使用gson，fastjson。也可以不像我一样使用getGenericSuperclass方法，而改为直接传入一个class类，都是可以的，看自己的喜好。
 ```kotlin
 abstract class GsonCallBack<E> :DataCallBack<E>() {
     private val gson=Gson()
