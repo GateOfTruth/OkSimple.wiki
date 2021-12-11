@@ -57,7 +57,7 @@ interface BaseProgressListener {
 - BitmapResultCallBack，获取bitmap，支持下载进度，通常情况下用不到，因为一般不会直接下载图片，都是接入第三方框架，作为GlideCallBack的父类
 
 ## DataCallBack
-DataCallBack继承自ResultCallBack并新增了三个方法
+DataCallBack继承自ResultCallBack并新增了三个方法，并且在构造方法里可以传入一个布尔值，该布尔值标识最后的结果是否要传递到主线程。设置该布尔值的原因在于，okhttp的异步请求，本身是会新开一个线程的，某些请求从发出到最后结束，都不需要和主线程或者UI发生交互，这个时候你可以传入false，表示该请求从始至终不和主线程发生交互，包括异常捕获，也是在子线程进行异常捕获，包括failure方法最后的回调也会在子线程。BitmapResultCallBack和FileResultCallBack同理
 ```kotlin
 
   /**
