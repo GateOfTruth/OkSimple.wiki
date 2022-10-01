@@ -55,7 +55,7 @@ interface BaseProgressListener {
 - BitmapResultCallBack，获取bitmap，支持下载进度，通常情况下用不到，因为一般不会直接下载图片，都是接入第三方框架，作为GlideCallBack的父类
 
 ## DataCallBack
-DataCallBack继承自ResultCallBack并新增了三个方法，并且在构造方法里可以传入一个布尔值，该布尔值标识最后的结果是否要传递到主线程，**默认是true**。设置该构造函数的原因在于，okhttp的异步请求，本身是会新开一个线程的，某些请求从发出到最后结束，都不需要和主线程或者UI发生交互，比如某些涉及到数据库读写的请求，或者配置读写请求，这个时候你可以传入false，表示该请求从始至终不和主线程发生交互，包括异常捕获，也是在子线程进行异常捕获，包括failure方法最后的回调也会在子线程。**BitmapResultCallBack和FileResultCallBack同理。继承自这三个callback的子类，如果要使用这个功能，需要自行配置构造函数并传递参数。**
+DataCallBack继承自ResultCallBack并新增了三个方法，这个类虽然放在oksimple里，但说实话只是作为演示用，因为我自己用的时候也会继承自ResultCallBack并重写，原因很简单，不管考虑再周全，也很难覆盖到所有情况。我把我自己使用的一个数据解析的callback放在下面，但是这个我自己项目中使用的callback，我没有放在oksimple里
 ```kotlin
 abstract class DataCallBack<E>(private val isMainThread: Boolean = true) : ResultCallBack() {
   /**
@@ -75,6 +75,78 @@ abstract fun stringToData(string:String):E
 abstract fun getData(data: E, rawBodyString: String, call: Call, response: Response)
 
 }
+```
+
+## NewDataCallBack
+NewDataCallBack继承自ResultCallBack并新增了2个方法， 是我自己实际使用的一个callback，其实这个框架的核心还是在于对ResultCallBack和其他父类的重写，我的一些同事拿到我的这个框架，一开始抱怨怎么还要自己去重写这个，重写这个。但是很多时候，为了提供更灵活，更具备扩展性的框架，把一些东西交给用户去重写是必要的。在我自己用的这个框架中，otherException没有默认实现，因为还有一个往下的封装。我会对otherException里的code做判断，从而得出具体是什么情况，当然处理方式也是多种多样的，具体看业务逻辑。
+```kotlin
+abstract class NewDataCallBack<E>(private val isMainThread: Boolean = true) : ResultCallBack() {
+    override fun start() {
+
+    }
+
+    override fun response(call: Call, response: Response) {
+        val responseBody = response.body
+        if (responseBody == null) {
+            if (isMainThread) {
+                OkSimple.mainHandler.post {
+                    responseBodyGetNull(call, response)
+                }
+            } else {
+                responseBodyGetNull(call, response)
+            }
+            return
+        }
+        if (response.code == 200) {
+            val rawString = responseBody.string()
+            val data = stringToData(rawString)
+            if (isMainThread) {
+                OkSimple.mainHandler.post {
+                    returnTheData(data, rawString, call, response)
+                }
+            } else {
+                returnTheData(data, rawString, call, response)
+            }
+        } else {
+            otherException(call, response, Exception("2000"))
+        }
+    }
+
+    open fun returnTheData(data: E?, rawString: String, call: Call, response: Response) {
+        if (data != null) {
+            getData(data, rawString, call, response)
+        } else {
+            otherException(
+                call,
+                response,
+                Exception("2001")
+            )
+        }
+    }
+
+    abstract fun stringToData(string: String): E?
+
+    abstract fun getData(data: E, rawBodyString: String, call: Call, response: Response)
+
+    override fun responseBodyGetNull(call: Call, response: Response) {
+
+    }
+
+    override fun downloadProgress(url: String, total: Long, current: Long) {
+
+    }
+
+    override fun downloadProgressOnMainThread(url: String, total: Long, current: Long) {
+
+    }
+
+    override fun uploadProgress(fileName: String, total: Long, current: Long) {
+
+    }
+
+    override fun uploadProgressOnMainThread(fileName: String, total: Long, current: Long) {
+
+    }
 ```
 
 ## GsonCallBack
