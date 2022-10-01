@@ -14,6 +14,7 @@
 ## [回调](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack)
 + [ResultCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#resultcallback)
 + [DataCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#datacallback)
++ [NewDataCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#newdatacallback)
 + [GsonCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#gsoncallback)
 + [FileResultCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#fileresultcallback)
 + [BitmapResultCallBack](https://github.com/GateOfTruth/OkSimple/wiki/ResultCallBack#bitmapresultcallback)
