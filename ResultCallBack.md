@@ -27,7 +27,8 @@ abstract class ResultCallBack : BaseProgressListener {
     abstract fun responseBodyGetNull(call: Call, response: Response)
 
     /**
-     * 捕获除了okhttp本身的异常外的其他异常，诸如http返回了404，500，其他在处理response过程中发生的异常也可以在这里处理，诸如json解析异常等
+     * 捕获除了okhttp本身的异常外的其他异常，诸如http返回了404，500，其他在处理response过程中发生的异常也可以在这里处理，诸如json解析异常等，在实际使用中，这个和 
+     failure()方法都是必须重写的，不然无法覆盖所有的错误情况
      */
     abstract fun otherException(call: Call, response: Response, e: Exception)
     
