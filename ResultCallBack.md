@@ -17,7 +17,7 @@ abstract class ResultCallBack : BaseProgressListener {
     abstract fun response(call: Call, response: Response)
 	
     /**
-     * 和okhttp3.Callback.onFailure(call: Call, e: IOException) 同步回调，用于接受异常，在主线程回调
+     * 和okhttp3.Callback.onFailure(call: Call, e: IOException) 同步回调，用于接受okhttp本身的各种异常，诸如SocketTimeoutException等，在主线程回调
      */
     abstract fun failure(call: Call, e: Exception)
 
@@ -27,9 +27,7 @@ abstract class ResultCallBack : BaseProgressListener {
     abstract fun responseBodyGetNull(call: Call, response: Response)
 
     /**
-     * 捕获诸如gson解析抛出的JsonSyntaxException之类的异常
-       需要注意的是，下文中的大部分ResultCallBack的子类，otherException的默认实现都是调用failure方便进行错误的统一处理，有特殊需要 
-       的话，可以自己进行重写。
+     * 捕获除了okhttp本身的异常外的其他异常，诸如http返回了404，500，其他在处理response过程中发生的异常也可以在这里处理，诸如json解析异常等
      */
     abstract fun otherException(call: Call, response: Response, e: Exception)
     
