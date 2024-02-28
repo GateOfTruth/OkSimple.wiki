@@ -79,7 +79,7 @@ abstract fun getData(data: E, rawBodyString: String, call: Call, response: Respo
 ```
 
 ## NewDataCallBack
-NewDataCallBack继承自ResultCallBack并新增了2个方法， 是我自己实际使用的一个callback，其实这个框架的核心还是在于对ResultCallBack和其他父类的重写，我的一些同事拿到我的这个框架，一开始抱怨怎么还要自己去重写这个，重写这个。但是很多时候，为了提供更灵活，更具备扩展性的框架，把一些东西交给用户去重写是必要的。当你熟悉之后，你会发现非常好用。在我自己用的这个框架中，otherException没有默认实现，因为还有一个往下的封装。我会对otherException里的code做判断，从而得出具体是什么情况，当然处理方式也是多种多样的，具体看业务逻辑。
+NewDataCallBack继承自ResultCallBack并新增了2个方法， 是我自己实际使用的一个callback，仅供一些不太知道怎么重写callback的人参考。其实这个框架的核心还是在于对ResultCallBack和其他父类的重写，我的一些同事拿到我的这个框架，一开始抱怨怎么还要自己去重写这个，重写这个。但是很多时候，为了提供更灵活，更具备扩展性的框架，把一些东西交给用户去重写是必要的。当你熟悉之后，你会发现非常好用。在我自己用的这个框架中，otherException没有默认实现，因为还有一个往下的封装。我会对otherException里的code做判断，从而得出具体是什么情况，当然处理方式也是多种多样的，具体看业务逻辑。
 ```kotlin
 abstract class NewDataCallBack<E>(private val isMainThread: Boolean = true) : ResultCallBack() {
     override fun start() {
