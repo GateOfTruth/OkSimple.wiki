@@ -1,7 +1,7 @@
 # OkSimple 简单易用，扩展性强的网络请求框架
 
 ## Oksimple是什么？
-oksimple是一个对okhttp进行二次封装的网络请求库，简单易用，扩展性强，基于okhttp5.X版本和kotlin。需要注意的是，项目中的一些类其实是属于示范类的代码，本不应该提交上来，比如[DataCallBack](https://github.com/GateOfTruth/OkSimple/blob/master/oklibrary/src/main/java/com/gateoftruth/oklibrary/DefaultStrategy.kt)和[RequestUntilSuccess](https://github.com/GateOfTruth/OkSimple/blob/master/oklibrary/src/main/java/com/gateoftruth/oklibrary/RequestUntilSuccess.kt)，但是一开始push的时候提交了上来，后面也就一直没删除，如果看到这类代码，无视就好了
+oksimple是一个对okhttp进行二次封装的网络请求库，简单易用，扩展性强，基于okhttp5.X版本和kotlin。需要注意的是，项目中的一些类其实是属于示范类的代码，本不应该提交上来，比如[DataCallBack](https://github.com/GateOfTruth/OkSimple/blob/master/oklibrary/src/main/java/com/gateoftruth/oklibrary/DefaultStrategy.kt)和[RequestUntilSuccess](https://github.com/GateOfTruth/OkSimple/blob/master/oklibrary/src/main/java/com/gateoftruth/oklibrary/RequestUntilSuccess.kt)，但是一开始push的时候提交了上来，后面也就一直没删除，如果看到这类代码，无视就好了。
 
 ## 为什么使用Oksimple？
 单独使用okhttp，每个请求你都需要编写request，处理callback，编码量太大。而使用retrofit，你又需要写太多的接口。而相对于目前现有的其他一些网络请求框架，oksimple对开发者更加友好。因为很多网络请求框架内部有很多复杂的逻辑，但这些未必适合每个人。oksimple选择尽可能的暴露okhttp原有接口与参数。扩展性更强且便于使用。
