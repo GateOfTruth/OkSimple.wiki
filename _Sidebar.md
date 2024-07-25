@@ -1,3 +1,4 @@
+## [首页](https://github.com/GateOfTruth/OkSimple/wiki)
 ## [初始化](https://github.com/GateOfTruth/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
 + [全局初始化](https://github.com/GateOfTruth/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%85%A8%E5%B1%80%E5%88%9D%E5%A7%8B%E5%8C%96)
 + [缓存](https://github.com/GateOfTruth/OkSimple/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96#%E7%BC%93%E5%AD%98)
