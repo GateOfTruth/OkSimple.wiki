@@ -56,7 +56,7 @@ interface BaseProgressListener {
 - BitmapResultCallBack，获取bitmap，支持下载进度，通常情况下用不到，因为一般不会直接下载图片，都是接入第三方框架，作为GlideCallBack的父类
 
 ## DataCallBack
-DataCallBack继承自ResultCallBack并新增了三个方法，这个类虽然放在oksimple里，但说实话只是作为演示用，因为我自己用的时候也会继承自ResultCallBack并重写，原因很简单，不管考虑再周全，也很难覆盖到所有情况。我把我自己使用的一个数据解析的callback放在下面，但是这个我自己项目中使用的callback，我没有放在oksimple里
+DataCallBack继承自ResultCallBack并新增了三个方法，这个类虽然放在lib里，但其实只是一个忘记删除的示例代码，仅供参考。
 ```kotlin
 abstract class DataCallBack<E>(private val isMainThread: Boolean = true) : ResultCallBack() {
   /**
